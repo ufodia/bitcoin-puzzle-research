@@ -1,0 +1,208 @@
+{
+ "holm": [
+  {
+   "test": "bin run >= 8",
+   "p_two_sided": 0.0618,
+   "holm": 1.0
+  },
+  {
+   "test": "PIT mean bin",
+   "p_two_sided": 0.3271,
+   "holm": 1.0
+  },
+  {
+   "test": "bin run >= 6",
+   "p_two_sided": 0.3388,
+   "holm": 1.0
+  },
+  {
+   "test": "bin run >= 10",
+   "p_two_sided": 0.3606,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.02 n_ge_11_both",
+   "p_two_sided": 0.4108,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.02 all_keys_last",
+   "p_two_sided": 0.4268,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.01 all_keys_first",
+   "p_two_sided": 0.4842,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.05 n_ge_11_both",
+   "p_two_sided": 0.4998,
+   "holm": 1.0
+  },
+  {
+   "test": "PIT mean dec",
+   "p_two_sided": 0.5093,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.05 all_keys_first",
+   "p_two_sided": 0.536,
+   "holm": 1.0
+  },
+  {
+   "test": "hex run >= 3",
+   "p_two_sided": 0.8334,
+   "holm": 1.0
+  },
+  {
+   "test": "PIT mean hex",
+   "p_two_sided": 0.9283,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.01 all_keys_last",
+   "p_two_sided": 0.937,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.02 all_keys_first",
+   "p_two_sided": 0.9404,
+   "holm": 1.0
+  },
+  {
+   "test": "dec run >= 3",
+   "p_two_sided": 0.9414,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.01 n_ge_11_both",
+   "p_two_sided": 1.0,
+   "holm": 1.0
+  },
+  {
+   "test": "edge 0.05 all_keys_last",
+   "p_two_sided": 1.0,
+   "holm": 1.0
+  },
+  {
+   "test": "hex run >= 2",
+   "p_two_sided": 1.0,
+   "holm": 1.0
+  },
+  {
+   "test": "hex run >= 4",
+   "p_two_sided": 1.0,
+   "holm": 1.0
+  },
+  {
+   "test": "dec run >= 4",
+   "p_two_sided": 1.0,
+   "holm": 1.0
+  }
+ ],
+ "all_maximal_runs": [
+  {
+   "L": 6,
+   "keys": "all",
+   "observed_runs": 51,
+   "expected_runs": 55.05,
+   "rho": 0.926,
+   "rho_95": [
+    0.69,
+    1.218
+   ]
+  },
+  {
+   "L": 6,
+   "keys": "n<=45",
+   "observed_runs": 13,
+   "expected_runs": 13.44,
+   "rho": 0.967,
+   "rho_95": [
+    0.515,
+    1.654
+   ]
+  },
+  {
+   "L": 6,
+   "keys": "n>45",
+   "observed_runs": 38,
+   "expected_runs": 41.61,
+   "rho": 0.913,
+   "rho_95": [
+    0.646,
+    1.254
+   ]
+  },
+  {
+   "L": 8,
+   "keys": "all",
+   "observed_runs": 6,
+   "expected_runs": 13.15,
+   "rho": 0.456,
+   "rho_95": [
+    0.167,
+    0.993
+   ]
+  },
+  {
+   "L": 8,
+   "keys": "n<=45",
+   "observed_runs": 1,
+   "expected_runs": 3.04,
+   "rho": 0.329,
+   "rho_95": [
+    0.008,
+    1.831
+   ]
+  },
+  {
+   "L": 8,
+   "keys": "n>45",
+   "observed_runs": 5,
+   "expected_runs": 10.11,
+   "rho": 0.495,
+   "rho_95": [
+    0.161,
+    1.155
+   ]
+  },
+  {
+   "L": 10,
+   "keys": "all",
+   "observed_runs": 1,
+   "expected_runs": 3.14,
+   "rho": 0.319,
+   "rho_95": [
+    0.008,
+    1.776
+   ]
+  },
+  {
+   "L": 10,
+   "keys": "n<=45",
+   "observed_runs": 0,
+   "expected_runs": 0.69,
+   "rho": 0.0,
+   "rho_95": [
+    0.0,
+    5.381
+   ]
+  },
+  {
+   "L": 10,
+   "keys": "n>45",
+   "observed_runs": 1,
+   "expected_runs": 2.45,
+   "rho": 0.408,
+   "rho_95": [
+    0.01,
+    2.272
+   ]
+  }
+ ],
+ "puzzle71_cell_aligned_share_binary_run_ge8": 0.08803,
+ "gain_if_cells_with_run_ge8_had_half_density": 0.046,
+ "gain_if_cells_with_run_ge8_never_hold_the_key": 0.0965
+}

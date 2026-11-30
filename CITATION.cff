@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+title: "Bitcoin Puzzle Research: measured negative results and methods for puzzle #71"
+type: software
+authors:
+  - alias: "ufodia"
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - bitcoin
+  - puzzle
+  - secp256k1
+  - negative results
+  - reproducibility

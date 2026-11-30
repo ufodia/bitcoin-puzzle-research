@@ -1,0 +1,29 @@
+{
+ "assumptions": {
+  "N71": 1.1805916207174113e+21,
+  "K": 1.15,
+  "E140_ops": 9.600249919444927e+20,
+  "rate_ops_per_s": 10000000000.0,
+  "prize_71_btc": 7.1,
+  "prize_140_btc": 14.0,
+  "pool_fee": 0.05,
+  "btc_usd": 60000.0
+ },
+ "one_year_at_10_gops": {
+  "work": 3.15576e+17,
+  "share_of_71_range": 0.0002673032693627231,
+  "ev71_btc": 0.001897853212475334,
+  "ev140_solo_btc": 1.1881212256259488e-06,
+  "ratio_71_over_140": 1597.3565420274942,
+  "ev140_pool_btc_if_pool_finishes": 0.004371928684376035,
+  "pool_break_even_probability_of_finishing": 0.43409976454046323
+ },
+ "crossover": {
+  "work_ops": 5.797083152474245e+20,
+  "years_at_10_gops": 1836.9848000083166,
+  "p71_at_crossover": 0.49103204281185103,
+  "p140_at_crossover": 0.24902339314029587
+ },
+ "break_even_cost_usd_per_tkey": 0.00036083603553033194,
+ "expected_work_71": 5.902958103587057e+20
+}
